@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню та Послуги — KAVOVNA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="brand-logo">KAVOVNA</a>
+            <nav class="main-nav" id="mainNav">
+                <a href="index.html" class="nav-link" data-i18n="nav_home">Головна</a>
+                <a href="about.html" class="nav-link" data-i18n="nav_about">Про нас</a>
+                <a href="services.html" class="nav-link active" data-i18n="nav_services">Меню та Послуги</a>
+                <a href="gallery.html" class="nav-link" data-i18n="nav_gallery">Галерея</a>
+                <a href="contacts.html" class="nav-link" data-i18n="nav_contacts">Контакти</a>
+            </nav>
+            <div class="header-actions">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="uk">UA</button>
+                    <button class="lang-btn" data-lang="ru">RU</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <button class="menu-toggle" id="menuToggle" aria-label="Мобільне меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 data-i18n="services_page_title">Меню та Послуги</h1>
+                <p data-i18n="services_page_subtitle">Кавова карта, авторські напої та свіжі десерти</p>
+            </div>
+        </section>
+
+        <section class="menu-section section-padding">
+            <div class="container">
+                <div class="menu-grid">
+                    <div class="menu-category">
+                        <h3 data-i18n="cat_classic">Класична кава</h3>
+                        <p data-i18n="cat_classic_desc">Широка класична кавова карта, приготована професійними бариста з добірних зерен.</p>
+                    </div>
+                    <div class="menu-category">
+                        <h3 data-i18n="cat_author">Авторські напої</h3>
+                        <p data-i18n="cat_author_desc">Унікальні рецепти та особливі смакові поєднання для справжніх поціновувачів.</p>
+                    </div>
+                    <div class="menu-category">
+                        <h3 data-i18n="cat_desserts">Свіжі десерти</h3>
+                        <p data-i18n="cat_desserts_desc">Смаколики та десерти, які чудово доповнюють улюблену чашку кави.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>KAVOVNA</h3>
+                <p data-i18n="footer_desc">Затишна кав'ярня у місті Кам'янське.</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_nav">Навігація</h4>
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">Про нас</a></li>
+                    <li><a href="services.html" data-i18n="nav_services">Меню та Послуги</a></li>
+                    <li><a href="gallery.html" data-i18n="nav_gallery">Галерея</a></li>
+                    <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_socials">Соцмережі</h4>
+                <ul>
+                    <li><a href="https://www.instagram.com/kavovna.ua/" target="_blank" rel="noopener">Instagram</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; KAVOVNA. Кам'янське, Україна.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
